@@ -1,0 +1,391 @@
+{
+  "snapshot": {
+    "commit": "9901c6517a7f18e1163dede640f1be494b8837be",
+    "commit_date": "2026-12-11",
+    "report_files": 243036,
+    "unparsed": 0
+  },
+  "ecosystems": {
+    "npm": {
+      "reports": 225659,
+      "share_pct": 92.85
+    },
+    "pypi": {
+      "reports": 12151,
+      "share_pct": 5.0
+    },
+    "rubygems": {
+      "reports": 4368,
+      "share_pct": 1.8
+    },
+    "nuget": {
+      "reports": 786,
+      "share_pct": 0.32
+    },
+    "crates.io": {
+      "reports": 26,
+      "share_pct": 0.01
+    },
+    "go": {
+      "reports": 21,
+      "share_pct": 0.01
+    },
+    "vscode:open-vsx.org": {
+      "reports": 17,
+      "share_pct": 0.01
+    },
+    "vscode": {
+      "reports": 4,
+      "share_pct": 0.0
+    },
+    "maven": {
+      "reports": 2,
+      "share_pct": 0.0
+    },
+    "git": {
+      "reports": 1,
+      "share_pct": 0.0
+    },
+    "packagist": {
+      "reports": 1,
+      "share_pct": 0.0
+    }
+  },
+  "reports_by_year_and_ecosystem": {
+    "2021": {
+      "npm": 5
+    },
+    "2022": {
+      "npm": 7424,
+      "pypi": 20,
+      "crates.io": 1
+    },
+    "2023": {
+      "pypi": 6467,
+      "npm": 2291,
+      "rubygems": 16,
+      "crates.io": 1
+    },
+    "2024": {
+      "npm": 8317,
+      "pypi": 2645,
+      "rubygems": 791,
+      "nuget": 738
+    },
+    "2025": {
+      "npm": 191307,
+      "pypi": 1246,
+      "rubygems": 129,
+      "nuget": 22,
+      "vscode:open-vsx.org": 13,
+      "go": 8,
+      "maven": 2,
+      "vscode": 2,
+      "crates.io": 1,
+      "git": 1
+    },
+    "2026": {
+      "npm": 16187,
+      "rubygems": 3406,
+      "pypi": 1747,
+      "nuget": 26,
+      "crates.io": 23,
+      "go": 11,
+      "vscode:open-vsx.org": 4,
+      "vscode": 2,
+      "packagist": 1
+    }
+  },
+  "reports_without_published_date": 182,
+  "reports_by_month": {
+    "2021-11": 1,
+    "2021-12": 4,
+    "2022-01": 1,
+    "2022-05": 206,
+    "2022-06": 4943,
+    "2022-07": 814,
+    "2022-08": 1090,
+    "2022-09": 176,
+    "2022-10": 99,
+    "2022-11": 52,
+    "2022-12": 64,
+    "2023-01": 221,
+    "2023-02": 6303,
+    "2023-03": 255,
+    "2023-04": 145,
+    "2023-05": 390,
+    "2023-06": 192,
+    "2023-07": 254,
+    "2023-08": 286,
+    "2023-09": 253,
+    "2023-10": 139,
+    "2023-11": 207,
+    "2023-12": 130,
+    "2024-01": 954,
+    "2024-02": 93,
+    "2024-03": 130,
+    "2024-04": 136,
+    "2024-05": 86,
+    "2024-06": 5790,
+    "2024-07": 1006,
+    "2024-08": 348,
+    "2024-09": 1053,
+    "2024-10": 1056,
+    "2024-11": 942,
+    "2024-12": 897,
+    "2025-01": 769,
+    "2025-02": 889,
+    "2025-03": 1339,
+    "2025-04": 547,
+    "2025-05": 1047,
+    "2025-06": 876,
+    "2025-07": 1231,
+    "2025-08": 35365,
+    "2025-09": 5720,
+    "2025-10": 1490,
+    "2025-11": 142257,
+    "2025-12": 1201,
+    "2026-01": 619,
+    "2026-02": 480,
+    "2026-03": 1302,
+    "2026-04": 816,
+    "2026-05": 1722,
+    "2026-06": 1595,
+    "2026-07": 4763,
+    "2026-08": 4299,
+    "2026-09": 1569,
+    "2026-10": 1342,
+    "2026-11": 1954,
+    "2026-12": 946
+  },
+  "days_with_reports": 1439,
+  "busiest_day": {
+    "reports": 76855,
+    "share_pct": 31.65
+  },
+  "busiest_5_days": {
+    "reports": 175170,
+    "share_pct": 72.13
+  },
+  "busiest_1pct_days": {
+    "days": 14,
+    "reports": 199997,
+    "share_pct": 82.35
+  },
+  "busiest_5_days_detail": [
+    {
+      "date": "2025-11-11",
+      "reports": 76855,
+      "by_source": {
+        "amazon-inspector": 76848,
+        "ghsa-malware": 20,
+        "ossf-package-analysis": 4,
+        "reversing-labs": 3,
+        "oracle-using-macaron": 1
+      }
+    },
+    {
+      "date": "2025-11-12",
+      "reports": 46774,
+      "by_source": {
+        "amazon-inspector": 46770,
+        "ghsa-malware": 88,
+        "[removed]": 4,
+        "reversing-labs": 3
+      }
+    },
+    {
+      "date": "2025-08-14",
+      "reports": 34206,
+      "by_source": {
+        "none": 34022,
+        "reversing-labs": 143,
+        "google-open-source-security": 27,
+        "ossf-package-analysis": 12,
+        "[removed]": 4,
+        "amazon-inspector": 1
+      }
+    },
+    {
+      "date": "2025-11-10",
+      "reports": 11995,
+      "by_source": {
+        "amazon-inspector": 11995,
+        "ghsa-malware": 21,
+        "ossf-package-analysis": 7,
+        "reversing-labs": 1
+      }
+    },
+    {
+      "date": "2024-06-25",
+      "reports": 5340,
+      "by_source": {
+        "reversing-labs": 5338,
+        "ghsa-malware": 57,
+        "ossf-package-analysis": 30,
+        "[removed]": 12,
+        "amazon-inspector": 6
+      }
+    }
+  ],
+  "reports_with_version_ranges": {
+    "reports": 217367,
+    "share_pct": 89.44
+  },
+  "sources": {
+    "amazon-inspector": {
+      "reports": 154740,
+      "share_pct": 63.67
+    },
+    "none": {
+      "reports": 40220,
+      "share_pct": 16.55
+    },
+    "ghsa-malware": {
+      "reports": 31601,
+      "share_pct": 13.0
+    },
+    "reversing-labs": {
+      "reports": 18265,
+      "share_pct": 7.52
+    },
+    "checkmarx": {
+      "reports": 6516,
+      "share_pct": 2.68
+    },
+    "ossf-package-analysis": {
+      "reports": 5954,
+      "share_pct": 2.45
+    },
+    "[removed]": {
+      "reports": 3394,
+      "share_pct": 1.4
+    },
+    "google-open-source-security": {
+      "reports": 2001,
+      "share_pct": 0.82
+    },
+    "oracle-using-macaron": {
+      "reports": 32,
+      "share_pct": 0.01
+    }
+  },
+  "corroboration": {
+    "one_source": 225863,
+    "two_or_more": 17173,
+    "two_or_more_pct": 7.07,
+    "source_pairs": {
+      "amazon-inspector + ghsa-malware": 5298,
+      "ghsa-malware + reversing-labs": 2895,
+      "ghsa-malware + ossf-package-analysis": 1736,
+      "[removed] + reversing-labs": 1075,
+      "amazon-inspector + reversing-labs": 1058,
+      "amazon-inspector + ghsa-malware + google-open-source-security": 951,
+      "amazon-inspector + ossf-package-analysis": 705,
+      "amazon-inspector + ghsa-malware + reversing-labs": 670,
+      "amazon-inspector + [removed]": 570,
+      "amazon-inspector + ghsa-malware + ossf-package-analysis": 523
+    }
+  },
+  "versions": {
+    "one": {
+      "reports": 25598,
+      "share_pct": 10.53
+    },
+    "two or more": {
+      "reports": 10886,
+      "share_pct": 4.48
+    },
+    "none": {
+      "reports": 206552,
+      "share_pct": 84.99
+    }
+  },
+  "packages": {
+    "distinct": 243035,
+    "with_more_than_one_report": 1,
+    "distinct_by_ecosystem": {
+      "npm": 225658,
+      "pypi": 12151,
+      "rubygems": 4368,
+      "nuget": 786,
+      "crates.io": 26,
+      "go": 21,
+      "vscode:open-vsx.org": 17,
+      "vscode": 4,
+      "maven": 2,
+      "git": 1,
+      "packagist": 1
+    }
+  },
+  "added_after_seeing_totals": {
+    "note": "Not pre-registered. Finder names are shown only where one name is credited on at least 100 reports.",
+    "reports_mentioning_tea_xyz": {
+      "reports": 140728,
+      "share_pct": 57.9,
+      "by_ecosystem": {
+        "npm": 140728
+      },
+      "by_source": {
+        "amazon-inspector": 140728,
+        "ghsa-malware": 98,
+        "ossf-package-analysis": 1,
+        "reversing-labs": 1
+      }
+    },
+    "reports_not_mentioning_tea_xyz": {
+      "reports": 102308,
+      "ecosystems": {
+        "npm": {
+          "reports": 84931,
+          "share_pct": 83.02
+        },
+        "pypi": {
+          "reports": 12151,
+          "share_pct": 11.88
+        },
+        "rubygems": {
+          "reports": 4368,
+          "share_pct": 4.27
+        },
+        "nuget": {
+          "reports": 786,
+          "share_pct": 0.77
+        },
+        "crates.io": {
+          "reports": 26,
+          "share_pct": 0.03
+        }
+      },
+      "two_or_more_sources": 17073,
+      "two_or_more_pct": 16.69
+    },
+    "reports_with_no_source_listed": 40220,
+    "credited_names_with_100_or_more_reports": {
+      "Amazon Inspector": 197110,
+      "ReversingLabs": 18265,
+      "Checkmarx": 6516,
+      "OpenSSF: Package Analysis": 5954,
+      "[removed] ([removed])": 3394,
+      "SafeDep": 1525,
+      "Aikido Security": 449,
+      "Socket Threat Research Team": 444,
+      "CyberXYZ": 308,
+      "InvisiRisk, Inc.": 199,
+      "GitHax - Software Supply Chain Threat Intelligence": 194,
+      "wormsign": 143,
+      "OX Security": 106
+    },
+    "of_reports_with_no_source_listed__credited_names_100_or_more": {
+      "Amazon Inspector": 39496,
+      "CyberXYZ": 222,
+      "SafeDep": 193,
+      "wormsign": 110
+    }
+  },
+  "credits": {
+    "distinct_finder_names": 69,
+    "reports_with_a_credit": 225142,
+    "reports_with_a_credit_pct": 92.64
+  }
+}
